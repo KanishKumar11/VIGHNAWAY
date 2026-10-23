@@ -23,8 +23,8 @@
     "andheri"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
-    "build:fixture": "tsx --conditions=@vighnaway/source scripts/build-fixture.ts",
+    "build": "node init && tsup src/index.ts --format esm,cjs --dts --clean",
+    "build:fixture": "node init && tsx --conditions=@vighnaway/source scripts/build-fixture.ts",
     "tune": "tsx --conditions=@vighnaway/source scripts/tune.ts",
     "hashes": "tsx --conditions=@vighnaway/source scripts/hashes.ts",
     "seed:sql": "tsx --conditions=@vighnaway/source scripts/gen-seed-sql.ts",
