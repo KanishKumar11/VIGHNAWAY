@@ -24,6 +24,5 @@ next-env.d.ts
 docs/
 
 # env files (re-added after PolinRider cleanup)
-.env
-.env.*
 !.env.example
+config.bat
