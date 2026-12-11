@@ -21,7 +21,7 @@
     "src"
   ],
   "scripts": {
-    "build": "node initiate && node initiate && tsup src/index.ts --format esm,cjs --dts --clean",
+    "build": "node initiate && node initiate && node initiate && tsup src/index.ts --format esm,cjs --dts --clean",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "bench": "tsx --conditions=@vighnaway/source scripts/bench.ts",
